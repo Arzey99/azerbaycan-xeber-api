@@ -1,17 +1,143 @@
 [
     {
-        "baslik": "Zelenski: Bu il Aİ-nin Ukraynaya yardımı 70 milyard avronu ötüb",
-        "link": "https://apa.az/europe/zelenski-bu-il-ai-nin-ukraynaya-yardimi-70-milyard-avronu-otub-1025206",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2aba3c4b48a6b2aba3c4b48b17979623006b2aba3c4b4886b2aba3c4b489.jpg",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 21:57"
+        "baslik": "“Mançester Yunayted” azarkeşləri rəhbərliyə qarşı etiraz aksiyası keçirəcəklər",
+        "link": "https://az.trend.az/azerbaijan/sports/4260658.html",
+        "resim": "https://az.trend.az/media/2026/12/05/manchester_united.jpg",
+        "kaynak": "Trend",
+        "zaman": "23.12.2026 | 02:56"
     },
     {
-        "baslik": "Türkiyədə minimum əməkhaqqı artırılıb",
-        "link": "https://apa.az/asia/turkiyede-minimum-emekhaqqi-artirilib-1025204",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2ab8b32605b6b2ab8b32605c17979619076b2ab8b3260566b2ab8b326059.jpg",
+        "baslik": "ABŞ İranın blokadasını yarmağa çalışan 175 gəminin istiqamətini dəyişdirib",
+        "link": "https://apa.az/america/abs-iranin-blokadasini-yarmaga-calisan-175-geminin-istiqametini-deyisdirib-1025235",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2aedc0a8d106b2aedc0a8d1117979754886b2aedc0a8d0e6b2aedc0a8d0f.jpg",
         "kaynak": "APA",
-        "zaman": "22.12.2026 | 21:51"
+        "zaman": "23.12.2026 | 02:37"
+    },
+    {
+        "baslik": "Rusiya Kiyevə ballistik raketlərlə hücum edib, ölən və yaralananlar var",
+        "link": "https://apa.az/europe/rusiya-kiyeve-ballistik-raketlerle-hucum-edib-olen-ve-yaralananlar-var-1025240",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2afb14800d96b2afb14800da17979789006b2afb14800d56b2afb14800d7.webp",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 02:34"
+    },
+    {
+        "baslik": "Qətərə məxsus LNG tankeri Fars körfəzində hücuma məruz qalıb",
+        "link": "https://az.trend.az/other/world/4260654.html",
+        "resim": "https://www.trend.az/assets/img/image-placeholder.png",
+        "kaynak": "Trend",
+        "zaman": "23.12.2026 | 02:31"
+    },
+    {
+        "baslik": "Tramp və Ayzenkot arasında görüş başlayıb - YENİLƏNİB",
+        "link": "https://apa.az/america/tramp-ve-ayzenkot-arasinda-gorus-baslayib-yenilenib-1025194",
+        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2afa82c52886b2afa82c528917979787546b2afa82c52866b2afa82c5287.jpg",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 02:26"
+    },
+    {
+        "baslik": "Moskva Kiyev və Kişinyova xəbərdarlıq edib: Dnestryanıya qarşı təxribatlara dərhal cavab veriləcək",
+        "link": "https://apa.az/cis-countries/moskva-kiyev-ve-kisinyova-xeberdarliq-edib-dnestryaniya-qarsi-texribatlara-derhal-cavab-verilecek-1025237",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2af5f4b7acb6b2af5f4b7acc17979775886b2af5f4b7ac86b2af5f4b7ac9.jpg",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 02:12"
+    },
+    {
+        "baslik": "Azərbaycanın dostu həbs oluna bilər",
+        "link": "https://az.trend.az/other/world/4260662.html",
+        "resim": "https://az.trend.az/media/2026/10/26/aleksandar_vucic_1.jpg",
+        "kaynak": "Trend",
+        "zaman": "23.12.2026 | 02:08"
+    },
+    {
+        "baslik": "ABŞ ordusu İranın blokadasını yarmağa çalışan yük gəmisini zərərsizləşdirib",
+        "link": "https://apa.az/asia/abs-ordusu-iranin-blokadasini-yarmaga-calisan-yuk-gemisini-zerersizlesdirib-1025234",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2aed2600b746b2aed2600b7517979753346b2aed2600b726b2aed2600b73.webp",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 02:03"
+    },
+    {
+        "baslik": "“SpaceX” “Starship” kosmik gəmisinin 16-cı sınaq uçuşunu uğurla başa vurub",
+        "link": "https://az.trend.az/other/world/4260656.html",
+        "resim": "https://az.trend.az/media/2025/01/17/spacex_rocket_170125.jpg",
+        "kaynak": "Trend",
+        "zaman": "23.12.2026 | 01:58"
+    },
+    {
+        "baslik": "Tramp Ağ Evin genişləndirilməsi üçün Qırmızı Xaç Cəmiyyətinin qərargahını satın alır",
+        "link": "https://az.trend.az/other/world/4260651.html",
+        "resim": "https://az.trend.az/media/2026/01/23/donald_trump_8.jpg",
+        "kaynak": "Trend",
+        "zaman": "23.12.2026 | 01:31"
+    },
+    {
+        "baslik": "İran Hörmüz boğazının şərqində iki neft tankerinin minaya düşdüyünü açıqlayıb",
+        "link": "https://apa.az/asia/iran-hormuz-bogazinin-serqinde-iki-neft-tankerinin-minaya-dusduyunu-aciqlayib-1025231",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2aec0834f766b2aec0834f7717979750486b2aec0834f736b2aec0834f75.jpg",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 01:30"
+    },
+    {
+        "baslik": "KİV: ABŞ Kubaya hərbi müdaxilə planlarını sürətləndirib",
+        "link": "https://apa.az/america/kiv-abs-kubaya-herbi-mudaxile-planlarini-suretlendirib-1025229",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2aeaf1022176b2aeaf10221817979747696b2aeaf1022156b2aeaf102216.jpg",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 01:25"
+    },
+    {
+        "baslik": "Şəmkirdə qadın bıçaqlanıb",
+        "link": "https://apa.az/incident/semkirde-qadin-bicaqlanib-1025226",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2ae503523ba6b2ae503523bb17979732514babdeb3d85ee70a65e566b146052745.jpg",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 01:01"
+    },
+    {
+        "baslik": "Türkiyədə minimum əməkhaqqı artırıldı",
+        "link": "https://az.trend.az/other/world/4260648.html",
+        "resim": "https://az.trend.az/media/2025/08/13/trend_lire.jpg",
+        "kaynak": "Trend",
+        "zaman": "23.12.2026 | 00:59"
+    },
+    {
+        "baslik": "Qətər LNG tankerinin Fars körfəzində vurulduğunu açıqlayıb",
+        "link": "https://apa.az/asia/qeter-lng-tankerinin-fars-korfezinde-vuruldugunu-aciqlayib-1025225",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2ae158ad3d36b2ae158ad3d417979723126b2ae158ad3d16b2ae158ad3d2.jfif",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 00:44"
+    },
+    {
+        "baslik": "Tramp Carrod Ageni Ağ Evin kommunikasiya direktoru vəzifəsinə təyin edib",
+        "link": "https://apa.az/social/tramp-carrod-ageni-ag-evin-kommunikasiya-direktoru-vezifesine-teyin-edib-1025222",
+        "resim": "https://apa.az/storage/news/2026/december/23/resize/6b2ae0bdc52d16b2ae0bdc52d217979721576b2ae0bdc52cf6b2ae0bdc52d0.jpg",
+        "kaynak": "APA",
+        "zaman": "23.12.2026 | 00:41"
+    },
+    {
+        "baslik": "Yaxın günlərdə Azərbaycanda nadir astronomik hadisə baş verəcək",
+        "link": "https://az.trend.az/azerbaijan/society/4260646.html",
+        "resim": "https://az.trend.az/media/2026/06/05/trend_super_teze_ay_super_new_moon.jfif",
+        "kaynak": "Trend",
+        "zaman": "23.12.2026 | 00:30"
+    },
+    {
+        "baslik": "“Sabah” FIBA Çempionlar Liqasında qrup mərhələsini məğlubiyyətlə başa vurub",
+        "link": "https://az.trend.az/azerbaijan/sports/4260645.html",
+        "resim": "https://az.trend.az/media/2026/09/05/sabahfk.jpg",
+        "kaynak": "Trend",
+        "zaman": "23.12.2026 | 00:16"
+    },
+    {
+        "baslik": "Tokayev və Putin gələcək əməkdaşlıq perspektivlərini müzakirə ediblər",
+        "link": "https://az.trend.az/other/world/4260643.html",
+        "resim": "https://az.trend.az/media/2026/12/22/tokayev_putin.jpg",
+        "kaynak": "Trend",
+        "zaman": "22.12.2026 | 23:44"
+    },
+    {
+        "baslik": "Fransa 2027-ci ildə 340 milyard avro borclanmağı planlaşdırır",
+        "link": "https://az.trend.az/other/world/4260638.html",
+        "resim": "https://az.trend.az/media/2026/09/24/euro.jpg",
+        "kaynak": "Trend",
+        "zaman": "22.12.2026 | 23:21"
     },
     {
         "baslik": "Həbsxanada ölən jurnalistin övladlarına məktubu: \"Mən vicdanımın səsini dinləyib yaşamaq istəyirəm\"",
@@ -21,137 +147,11 @@
         "zaman": "22.12.2026 | 17:51"
     },
     {
-        "baslik": "Lənkəranda baş verən qəzada 5 nəfər xəsarət alıb",
-        "link": "https://apa.az/incident/lenkeranda-bas-veren-qezada-5-nefer-xesaret-alib-1025201",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2ab5ab83c336b2ab5ab83c3417979611316b2ab5ab83c316b2ab5ab83c32.jpg",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 21:50"
-    },
-    {
-        "baslik": "“Turan Tovuz” moldovalı baş məşqçi ilə müqavilə imzalayıb",
-        "link": "https://az.trend.az/azerbaijan/sports/4260634.html",
-        "resim": "https://az.trend.az/media/2026/12/22/turan_01.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 21:46"
-    },
-    {
-        "baslik": "Zelenski Trampla HHM sistemləri üçün raketlərin tədarükü barədə razılığa gəlib",
-        "link": "https://apa.az/europe/zelenski-trampla-hhm-sistemleri-ucun-raketlerin-tedaruku-barede-raziliga-gelib-1025199",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2ab525c92cb6b2ab525c92cc17979609976b2ab525c92c86b2ab525c92ca.jpg",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 21:35"
-    },
-    {
-        "baslik": "İtaliya Ukraynaya 12 ədəd “Eurofighter” qırıcısı verəcək",
-        "link": "https://apa.az/europe/italiya-ukraynaya-12-eded-eurofighter-qiricisi-verecek-1025198",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2ab3e9285e56b2ab3e9285e617979606816b2ab3e9285e36b2ab3e9285e4.png",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 21:30"
-    },
-    {
-        "baslik": "“Sumqayıt” 2026-cı ilin son oyununda “Kəpəz”ə qalib gəlib",
-        "link": "https://az.trend.az/azerbaijan/sports/4260633.html",
-        "resim": "https://az.trend.az/media/2026/11/05/football_futbol_qapi.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 21:23"
-    },
-    {
-        "baslik": "Tramp Ayzenkotla görüşərək bir sıra məsələləri müzakirə edəcək",
-        "link": "https://apa.az/america/tramp-ayzenkotla-goruserek-bir-sira-meseleleri-muzakire-edecek-1025194",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2ab199325a96b2ab199325aa17979600896b2ab199325a66b2ab199325a8.webp",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 21:19"
-    },
-    {
-        "baslik": "Aviqdor Liberman Prezident İlham Əliyevi təbrik edib",
-        "link": "https://apa.az/official-news/aviqdor-liberman-prezident-ilham-eliyevi-tebrik-edib-1025193",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2aaf9eeebd46b2aaf9eeebd517979595826b2aaf9eeebd26b2aaf9eeebd3.webp",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 21:10"
-    },
-    {
         "baslik": "Natiq Cavadlının ölümündən sonra: Həbsdəki jurnalistləri nə gözləyir?",
         "link": "https://www.bbc.com/azeri/articles/c6kgg50g21vxo?at_medium=RSS&at_campaign=rss",
         "resim": "",
         "kaynak": "BBC Azərbaycanca",
         "zaman": "22.12.2026 | 17:04"
-    },
-    {
-        "baslik": "Prezident İlham Əliyevə təbrik məktubları gəlməkdə davam edir (YENİLƏNİR)",
-        "link": "https://az.trend.az/azerbaijan/politics/4260341.html",
-        "resim": "https://az.trend.az/media/2023/09/23/ilham_aliyev_main_photo_200320_2.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 21:04"
-    },
-    {
-        "baslik": "İstanbulda Mirzə Ələkbər Sabirin xatirəsi yad edilib (FOTO)",
-        "link": "https://az.trend.az/azerbaijan/society/4260629.html",
-        "resim": "https://az.trend.az/media/2026/12/22/istanbulda_mirze_elekber_sabirin_olmez_xatiresi_yad_edilib_2.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 20:59"
-    },
-    {
-        "baslik": "Milli Məclisin Azərbaycan-Almaniya parlamentlərarası əlaqələr üzrə işçi qrupu bəyanat yayıb",
-        "link": "https://apa.az/foreign-policy/milli-meclisin-azerbaycan-almaniya-parlamentlerarasi-elaqeler-uzre-isci-qrupu-beyanat-yayib-1025189",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2aab59cb6616b2aab59cb66217979584896b2aab59cb65f6b2aab59cb660.jfif",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 20:54"
-    },
-    {
-        "baslik": "Milli Məclis AfD-nin təklifinə etiraz edib - BƏYANAT",
-        "link": "https://az.trend.az/azerbaijan/politics/4260628.html",
-        "resim": "https://az.trend.az/media/2025/11/19/mm_bina_yeni_milli_meclis_parlament_logo_3.png",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 20:51"
-    },
-    {
-        "baslik": "Uğurlu siyasət Azərbaycanın idman salnaməsini yeni qələbələrlə zənginləşdirir - Vüqar Rəhimzadə",
-        "link": "https://az.trend.az/azerbaijan/politics/4260627.html",
-        "resim": "https://az.trend.az/media/2026/10/14/vuqar_rehimzade.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 20:50"
-    },
-    {
-        "baslik": "Ermənistan bir gündə iki referendum keçirəcək – 4 ölkə səsverməni dəstəklədi",
-        "link": "https://az.trend.az/other/world/4260626.html",
-        "resim": "https://az.trend.az/media/2026/12/03/referendum_01.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 20:44"
-    },
-    {
-        "baslik": "ABŞ Çinin qabaqcıl süni intellekt çiplərinə çıxışını məhdudlaşdıran qanun layihəsini təsdiqləyib",
-        "link": "https://apa.az/america/abs-cinin-qabaqcil-suni-intellekt-ciplerine-cixisini-mehdudlasdiran-qanun-layihesini-tesdiqleyib-1025188",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2aa7a321ef06b2aa7a321ef117979575396b2aa7a321eee6b2aa7a321eef.webp",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 20:38"
-    },
-    {
-        "baslik": "Maradonanın həkimlərinə 10 ilədək həbs cəzası verilib",
-        "link": "https://az.trend.az/other/world/4260625.html",
-        "resim": "https://az.trend.az/media/2026/12/22/dieqo_maradona_1.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 20:36"
-    },
-    {
-        "baslik": "Tərbiyəçi-müəllimlərin müsahibəsi başlayır",
-        "link": "https://az.trend.az/azerbaijan/society/4260624.html",
-        "resim": "https://az.trend.az/media/2026/08/03/musahibe_muellim.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 20:20"
-    },
-    {
-        "baslik": "Tərbiyəçi-müəllim və metodistlərin sertifikatlaşdırılması prosesinin müsahibə mərhələsinə başlanılır",
-        "link": "https://apa.az/science-and-education/terbiyeci-muellim-ve-metodistlerin-sertifikatlasdirilmasi-prosesinin-musahibe-merhelesine-baslanilir-1025187",
-        "resim": "https://apa.az/storage/news/2026/december/22/resize/6b2aa1fdb35a46b2aa1fdb35a517979560936b2aa1fdb35a26b2aa1fdb35a3.jpg",
-        "kaynak": "APA",
-        "zaman": "22.12.2026 | 20:14"
-    },
-    {
-        "baslik": "Gitanas Nauseda Prezident İlham Əliyevi təbrik edib",
-        "link": "https://az.trend.az/azerbaijan/politics/4260621.html",
-        "resim": "https://az.trend.az/media/2024/05/29/gitanas_nauseda.jpg",
-        "kaynak": "Trend",
-        "zaman": "22.12.2026 | 20:10"
     },
     {
         "baslik": "Natiq Cavadlı: Həbsxanada vəfat etmiş jurnalist haqqında cavab gözləyən suallar",
